@@ -1,0 +1,53 @@
+{
+    "zero_shot": {
+        "total_samples": 30,
+        "successful_predictions": 30,
+        "failed_predictions": 0,
+        "valid_predictions": 30,
+        "invalid_predictions": 0,
+        "accuracy": 0.8333,
+        "precision": 0.8571,
+        "recall": 0.8,
+        "f1_score": 0.8276,
+        "valid_prediction_rate": 1.0,
+        "average_input_tokens": 139.13,
+        "average_output_tokens": 364.03,
+        "average_total_tokens": 503.17,
+        "average_latency": 23.1613,
+        "total_tokens": 15095
+    },
+    "one_shot": {
+        "total_samples": 30,
+        "successful_predictions": 30,
+        "failed_predictions": 0,
+        "valid_predictions": 30,
+        "invalid_predictions": 0,
+        "accuracy": 0.8333,
+        "precision": 0.8571,
+        "recall": 0.8,
+        "f1_score": 0.8276,
+        "valid_prediction_rate": 1.0,
+        "average_input_tokens": 213.13,
+        "average_output_tokens": 394.13,
+        "average_total_tokens": 607.27,
+        "average_latency": 110.0715,
+        "total_tokens": 18218
+    },
+    "few_shot": {
+        "total_samples": 30,
+        "successful_predictions": 30,
+        "failed_predictions": 0,
+        "valid_predictions": 30,
+        "invalid_predictions": 0,
+        "accuracy": 0.8667,
+        "precision": 1.0,
+        "recall": 0.7333,
+        "f1_score": 0.8462,
+        "valid_prediction_rate": 1.0,
+        "average_input_tokens": 310.13,
+        "average_output_tokens": 436.63,
+        "average_total_tokens": 746.77,
+        "average_latency": 62.1443,
+        "total_tokens": 22403
+    }
+}

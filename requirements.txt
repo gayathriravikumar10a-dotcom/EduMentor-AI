@@ -1,0 +1,12 @@
+ollama
+datasets
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+streamlit
+pytest
+tqdm
+

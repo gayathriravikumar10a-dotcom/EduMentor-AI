@@ -1,0 +1,30 @@
+{
+    "one_shot": [
+        {
+            "text": "just because it really happened to you , honey , doesn't mean that it's interesting to anyone else .",
+            "label": "Negative"
+        },
+        {
+            "text": "a playful iranian parable about openness , particularly the need for people of diverse political perspectives to get along despite their ideological differences .",
+            "label": "Positive"
+        }
+    ],
+    "few_shot": [
+        {
+            "text": "just because it really happened to you , honey , doesn't mean that it's interesting to anyone else .",
+            "label": "Negative"
+        },
+        {
+            "text": "this rather unfocused , all-over-the-map movie would be a lot better if it pared down its plots and characters to a few rather than dozens . . . or if it were subtler . . . or if it had a sense of humor .",
+            "label": "Negative"
+        },
+        {
+            "text": "a playful iranian parable about openness , particularly the need for people of diverse political perspectives to get along despite their ideological differences .",
+            "label": "Positive"
+        },
+        {
+            "text": "spielberg's first real masterpiece , it deserved all the hearts it won -- and wins still , 20 years later .",
+            "label": "Positive"
+        }
+    ]
+}

@@ -1,0 +1,4 @@
+,total_samples,successful_predictions,failed_predictions,valid_predictions,invalid_predictions,accuracy,precision,recall,f1_score,valid_prediction_rate,average_input_tokens,average_output_tokens,average_total_tokens,average_latency,total_tokens
+zero_shot,30.0,30.0,0.0,30.0,0.0,0.8333,0.8571,0.8,0.8276,1.0,139.13,364.03,503.17,23.1613,15095.0
+one_shot,30.0,30.0,0.0,30.0,0.0,0.8333,0.8571,0.8,0.8276,1.0,213.13,394.13,607.27,110.0715,18218.0
+few_shot,30.0,30.0,0.0,30.0,0.0,0.8667,1.0,0.7333,0.8462,1.0,310.13,436.63,746.77,62.1443,22403.0

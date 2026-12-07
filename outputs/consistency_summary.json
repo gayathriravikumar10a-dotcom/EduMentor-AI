@@ -1,0 +1,23 @@
+{
+    "zero_shot": {
+        "total_reviews": 3,
+        "consistent_reviews": 3,
+        "inconsistent_reviews": 0,
+        "consistency_rate": 1.0,
+        "failed_calls": 0
+    },
+    "one_shot": {
+        "total_reviews": 3,
+        "consistent_reviews": 3,
+        "inconsistent_reviews": 0,
+        "consistency_rate": 1.0,
+        "failed_calls": 0
+    },
+    "few_shot": {
+        "total_reviews": 3,
+        "consistent_reviews": 3,
+        "inconsistent_reviews": 0,
+        "consistency_rate": 1.0,
+        "failed_calls": 0
+    }
+}
