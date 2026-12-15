@@ -1,0 +1,89 @@
+
+[
+  {
+    "id": "sum_001",
+    "document": "Artificial Intelligence is transforming many industries, including healthcare, education, finance, and transportation. In healthcare, AI systems assist doctors in analyzing medical images and identifying potential diseases. In education, AI-powered platforms provide personalized learning experiences. Financial institutions use AI to detect fraudulent transactions and assess risks. Transportation companies use AI in route optimization and autonomous driving research. Despite these benefits, AI systems introduce challenges related to data privacy, algorithmic bias, transparency, and accountability.",
+    "reference_summary": "Artificial Intelligence is transforming healthcare, education, finance, and transportation through applications such as medical image analysis, personalized learning, fraud detection, and route optimization. However, challenges include privacy, bias, transparency, and accountability.",
+    "category": "artificial_intelligence",
+    "difficulty": "medium",
+    "key_points": [
+      "AI is used across multiple industries",
+      "Healthcare uses AI for medical image analysis",
+      "Education uses AI for personalized learning",
+      "Finance uses AI for fraud detection",
+      "Transportation uses AI for route optimization",
+      "AI introduces privacy and bias challenges"
+    ]
+  },
+  {
+    "id": "sum_002",
+    "document": "Machine learning is a branch of artificial intelligence that enables computers to learn patterns from data. Supervised learning uses labeled datasets to predict known outputs. Unsupervised learning identifies hidden patterns in unlabeled datasets. Reinforcement learning trains agents through rewards and penalties received from interactions with an environment. Machine learning is used in recommendation systems, fraud detection, healthcare, and predictive maintenance.",
+    "reference_summary": "Machine learning enables computers to learn patterns from data. Its major approaches are supervised learning, unsupervised learning, and reinforcement learning. Applications include recommendations, fraud detection, healthcare, and predictive maintenance.",
+    "category": "machine_learning",
+    "difficulty": "easy",
+    "key_points": [
+      "Machine learning learns patterns from data",
+      "Supervised learning uses labeled data",
+      "Unsupervised learning uses unlabeled data",
+      "Reinforcement learning uses rewards and penalties",
+      "Applications include recommendations and fraud detection"
+    ]
+  },
+  {
+    "id": "sum_003",
+    "document": "Retrieval-Augmented Generation, commonly known as RAG, combines information retrieval with large language models. When a user submits a query, the system retrieves relevant documents from an external knowledge base. These documents are provided as context to the language model, which generates an answer using the retrieved information. RAG can improve factual grounding and provide access to information not included in the model's original training data. However, retrieval quality, document relevance, context length, and incorrect source information can affect the final response.",
+    "reference_summary": "RAG combines document retrieval with language generation. It retrieves relevant external information and supplies it as context to an LLM, improving factual grounding and access to external knowledge. Its performance depends on retrieval quality, relevance, context length, and source accuracy.",
+    "category": "generative_ai",
+    "difficulty": "hard",
+    "key_points": [
+      "RAG combines retrieval and generation",
+      "Documents are retrieved from external knowledge bases",
+      "Retrieved information becomes LLM context",
+      "RAG can improve factual grounding",
+      "Retrieval and source quality affect performance"
+    ]
+  },
+  {
+    "id": "sum_004",
+    "document": "Large Language Models are neural network-based systems trained on large collections of text. They learn statistical patterns in language and generate text by predicting subsequent tokens. Transformer architectures use attention mechanisms to process relationships between tokens. LLMs are applied in conversational assistants, code generation, translation, summarization, and information extraction. However, they can generate incorrect information, reflect biases in training data, and produce inconsistent responses.",
+    "reference_summary": "LLMs are neural network systems trained on large text collections to generate language through next-token prediction. Transformer attention enables contextual processing. Applications include conversation, coding, translation, and summarization, but limitations include hallucinations, bias, and inconsistent outputs.",
+    "category": "large_language_models",
+    "difficulty": "medium",
+    "key_points": [
+      "LLMs are trained on large text collections",
+      "They generate text through token prediction",
+      "Transformers use attention mechanisms",
+      "Applications include coding and summarization",
+      "Limitations include hallucinations and bias"
+    ]
+  },
+  {
+    "id": "sum_005",
+    "document": "Software testing is an essential part of software development. Unit testing verifies individual functions or components. Integration testing checks whether different components work correctly together. System testing evaluates the complete application against requirements. Acceptance testing determines whether the software meets user expectations. Automated testing tools help developers identify defects early, improve reliability, and reduce the cost of fixing problems.",
+    "reference_summary": "Software testing verifies software quality at different levels: unit, integration, system, and acceptance testing. Automated testing helps detect defects early, improve reliability, and reduce correction costs.",
+    "category": "software_engineering",
+    "difficulty": "easy",
+    "key_points": [
+      "Testing is essential in software development",
+      "Unit testing checks individual components",
+      "Integration testing checks component interactions",
+      "System testing checks the complete application",
+      "Acceptance testing checks user requirements",
+      "Automation improves reliability"
+    ]
+  },
+  {
+    "id": "sum_006",
+    "document": "Data preprocessing prepares raw data for machine learning models. Common operations include handling missing values, removing duplicates, encoding categorical variables, scaling numerical features, and splitting data into training, validation, and test sets. Proper preprocessing improves data quality and helps models learn meaningful patterns. Data leakage must be avoided because it can lead to unrealistically high evaluation scores.",
+    "reference_summary": "Data preprocessing prepares raw data through missing-value handling, deduplication, categorical encoding, feature scaling, and dataset splitting. It improves data quality, but data leakage must be avoided to ensure reliable evaluation.",
+    "category": "data_science",
+    "difficulty": "medium",
+    "key_points": [
+      "Preprocessing prepares raw data",
+      "Missing values and duplicates are handled",
+      "Categorical encoding and feature scaling are used",
+      "Data is split into training, validation, and testing",
+      "Data leakage causes misleading evaluation results"
+    ]
+  }
+]

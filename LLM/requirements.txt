@@ -1,0 +1,15 @@
+openai
+python-dotenv
+pandas
+numpy
+scikit-learn
+sentence-transformers
+rouge-score
+nltk
+streamlit
+plotly
+fastapi
+uvicorn
+pydantic
+pytest
+httpx

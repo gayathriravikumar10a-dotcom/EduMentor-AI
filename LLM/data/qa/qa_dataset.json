@@ -1,0 +1,111 @@
+
+[
+  {
+    "id": "qa_001",
+    "question": "What is machine learning?",
+    "context": "Machine learning is a subset of artificial intelligence that enables computer systems to learn patterns from data and improve their performance without being explicitly programmed for every task.",
+    "reference_answer": "Machine learning is a subset of artificial intelligence that enables computers to learn patterns from data and improve their performance without explicit programming for every task.",
+    "category": "artificial_intelligence",
+    "difficulty": "easy",
+    "answerable": true
+  },
+  {
+    "id": "qa_002",
+    "question": "What is the difference between supervised and unsupervised learning?",
+    "context": "Supervised learning uses labeled training data, where each input has a known target output. Unsupervised learning uses unlabeled data to discover hidden patterns, structures, or groups.",
+    "reference_answer": "Supervised learning uses labeled data to learn mappings between inputs and known outputs, whereas unsupervised learning uses unlabeled data to discover patterns or structures.",
+    "category": "machine_learning",
+    "difficulty": "medium",
+    "answerable": true
+  },
+  {
+    "id": "qa_003",
+    "question": "What is a neural network?",
+    "context": "A neural network is a machine learning model inspired by the human brain. It consists of interconnected processing units called neurons, organized into layers that learn patterns from data.",
+    "reference_answer": "A neural network is a machine learning model inspired by the brain, consisting of interconnected neurons arranged in layers that learn patterns from data.",
+    "category": "deep_learning",
+    "difficulty": "easy",
+    "answerable": true
+  },
+  {
+    "id": "qa_004",
+    "question": "What is the purpose of an activation function in a neural network?",
+    "context": "Activation functions introduce non-linearity into neural networks. Without non-linear activation functions, multiple linear layers would behave like a single linear transformation. Common activation functions include ReLU, sigmoid, and tanh.",
+    "reference_answer": "Activation functions introduce non-linearity into neural networks, allowing them to learn complex relationships that cannot be represented by purely linear transformations.",
+    "category": "deep_learning",
+    "difficulty": "medium",
+    "answerable": true
+  },
+  {
+    "id": "qa_005",
+    "question": "What is Retrieval-Augmented Generation (RAG)?",
+    "context": "Retrieval-Augmented Generation combines information retrieval with generative language models. A retriever finds relevant information from an external knowledge source, and the language model uses the retrieved information to generate a response.",
+    "reference_answer": "RAG is a technique that combines information retrieval with generative language models. It retrieves relevant external information and uses it to generate more contextually grounded responses.",
+    "category": "generative_ai",
+    "difficulty": "medium",
+    "answerable": true
+  },
+  {
+    "id": "qa_006",
+    "question": "Why are embeddings used in semantic search?",
+    "context": "Embeddings represent text as numerical vectors in a high-dimensional space. Texts with similar meanings tend to have vectors that are close to each other. Semantic search uses these representations to retrieve meaningfully related content.",
+    "reference_answer": "Embeddings convert text into numerical vectors that capture semantic meaning. Semantic search compares these vectors to retrieve text with similar meanings, even when the exact words differ.",
+    "category": "generative_ai",
+    "difficulty": "medium",
+    "answerable": true
+  },
+  {
+    "id": "qa_007",
+    "question": "What is overfitting in machine learning?",
+    "context": "Overfitting occurs when a model learns the training data too closely, including noise and irrelevant details. It may achieve high training performance but perform poorly on unseen data.",
+    "reference_answer": "Overfitting occurs when a model memorizes training data, including noise, and consequently performs poorly on unseen data.",
+    "category": "machine_learning",
+    "difficulty": "easy",
+    "answerable": true
+  },
+  {
+    "id": "qa_008",
+    "question": "What is the purpose of tokenization in large language models?",
+    "context": "Tokenization converts text into smaller units called tokens. Tokens may represent words, subwords, or characters. Language models process token IDs rather than raw text directly.",
+    "reference_answer": "Tokenization converts text into tokens such as words, subwords, or characters, which are represented as numerical IDs for processing by language models.",
+    "category": "large_language_models",
+    "difficulty": "medium",
+    "answerable": true
+  },
+  {
+    "id": "qa_009",
+    "question": "What is the role of temperature in language model generation?",
+    "context": "Temperature is a generation parameter that adjusts the probability distribution over possible next tokens. Lower temperatures generally make outputs more predictable, while higher temperatures generally increase randomness.",
+    "reference_answer": "Temperature controls the randomness of token selection during generation. Lower values generally produce more predictable outputs, while higher values increase randomness.",
+    "category": "large_language_models",
+    "difficulty": "medium",
+    "answerable": true
+  },
+  {
+    "id": "qa_010",
+    "question": "What is the difference between precision and recall?",
+    "context": "Precision measures the proportion of predicted positive cases that are actually positive. Recall measures the proportion of actual positive cases that the model correctly identifies.",
+    "reference_answer": "Precision is the proportion of predicted positives that are correct, while recall is the proportion of actual positives correctly identified.",
+    "category": "machine_learning",
+    "difficulty": "medium",
+    "answerable": true
+  },
+  {
+    "id": "qa_011",
+    "question": "Who invented the fictional QuantumNet algorithm described in the 2025 research paper?",
+    "context": "The document discusses neural networks, model evaluation, and optimization techniques. It contains no information about an algorithm named QuantumNet or its inventor.",
+    "reference_answer": "Insufficient information.",
+    "category": "insufficient_context",
+    "difficulty": "hard",
+    "answerable": false
+  },
+  {
+    "id": "qa_012",
+    "question": "What was the exact accuracy achieved by the fictional AlphaBrain model in its 2025 medical trial?",
+    "context": "The document describes machine learning applications in healthcare and discusses medical image classification. It does not mention AlphaBrain or provide any medical trial accuracy results.",
+    "reference_answer": "Insufficient information.",
+    "category": "insufficient_context",
+    "difficulty": "hard",
+    "answerable": false
+  }
+]
