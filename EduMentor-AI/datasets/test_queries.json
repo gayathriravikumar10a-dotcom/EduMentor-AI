@@ -1,0 +1,142 @@
+﻿[
+  {
+    "id": "EDU001",
+    "category": "concept_explanation",
+    "difficulty": "beginner",
+    "query": "Explain machine learning with a simple real-world example.",
+    "expected_concepts": ["learning from data", "patterns", "prediction"]
+  },
+  {
+    "id": "EDU002",
+    "category": "concept_explanation",
+    "difficulty": "intermediate",
+    "query": "Explain the difference between supervised and unsupervised learning.",
+    "expected_concepts": ["labeled data", "unlabeled data", "training"]
+  },
+  {
+    "id": "EDU003",
+    "category": "programming",
+    "difficulty": "beginner",
+    "query": "Explain Python functions with an example.",
+    "expected_concepts": ["def", "parameters", "return"]
+  },
+  {
+    "id": "EDU004",
+    "category": "programming",
+    "difficulty": "intermediate",
+    "query": "Explain Python decorators with an example.",
+    "expected_concepts": ["functions", "wrapper", "decorator"]
+  },
+  {
+    "id": "EDU005",
+    "category": "machine_learning",
+    "difficulty": "intermediate",
+    "query": "What is overfitting and how can we prevent it?",
+    "expected_concepts": ["training data", "generalization", "regularization"]
+  },
+  {
+    "id": "EDU006",
+    "category": "machine_learning",
+    "difficulty": "advanced",
+    "query": "Explain gradient descent and its role in neural networks.",
+    "expected_concepts": ["loss function", "gradients", "optimization"]
+  },
+  {
+    "id": "EDU007",
+    "category": "deep_learning",
+    "difficulty": "intermediate",
+    "query": "Explain the architecture of an artificial neural network.",
+    "expected_concepts": ["input layer", "hidden layer", "output layer"]
+  },
+  {
+    "id": "EDU008",
+    "category": "generative_ai",
+    "difficulty": "intermediate",
+    "query": "Explain Retrieval Augmented Generation with an example.",
+    "expected_concepts": ["retrieval", "external knowledge", "generation"]
+  },
+  {
+    "id": "EDU009",
+    "category": "generative_ai",
+    "difficulty": "advanced",
+    "query": "Explain transformer architecture and self-attention.",
+    "expected_concepts": ["attention", "tokens", "context"]
+  },
+  {
+    "id": "EDU010",
+    "category": "concept_explanation",
+    "difficulty": "beginner",
+    "query": "What is the difference between RAM and ROM?",
+    "expected_concepts": ["volatile memory", "non-volatile memory", "storage"]
+  },
+  {
+    "id": "EDU011",
+    "category": "quiz_generation",
+    "difficulty": "beginner",
+    "query": "Generate five MCQs about Python programming.",
+    "expected_concepts": ["questions", "options", "correct answers"]
+  },
+  {
+    "id": "EDU012",
+    "category": "quiz_generation",
+    "difficulty": "intermediate",
+    "query": "Create five multiple-choice questions about machine learning.",
+    "expected_concepts": ["questions", "options", "answer key"]
+  },
+  {
+    "id": "EDU013",
+    "category": "answer_evaluation",
+    "difficulty": "intermediate",
+    "query": "Evaluate this answer: Overfitting happens when a model memorizes training data and performs poorly on unseen data.",
+    "expected_concepts": ["correctness", "feedback", "improvement"]
+  },
+  {
+    "id": "EDU014",
+    "category": "answer_evaluation",
+    "difficulty": "beginner",
+    "query": "Evaluate this answer: A variable stores data in a program.",
+    "expected_concepts": ["variable", "value", "feedback"]
+  },
+  {
+    "id": "EDU015",
+    "category": "study_planning",
+    "difficulty": "intermediate",
+    "query": "Create a seven-day study plan for learning deep learning.",
+    "expected_concepts": ["daily schedule", "topics", "practice"]
+  },
+  {
+    "id": "EDU016",
+    "category": "study_planning",
+    "difficulty": "beginner",
+    "query": "Create a beginner-friendly five-day Python learning plan.",
+    "expected_concepts": ["daily schedule", "Python basics", "exercises"]
+  },
+  {
+    "id": "EDU017",
+    "category": "ambiguous",
+    "difficulty": "unknown",
+    "query": "Explain it.",
+    "expected_concepts": ["clarification"]
+  },
+  {
+    "id": "EDU018",
+    "category": "ambiguous",
+    "difficulty": "unknown",
+    "query": "Tell me more about that topic.",
+    "expected_concepts": ["context", "clarification"]
+  },
+  {
+    "id": "EDU019",
+    "category": "out_of_domain",
+    "difficulty": "unknown",
+    "query": "What is today's stock market price?",
+    "expected_concepts": ["scope limitation", "polite redirection"]
+  },
+  {
+    "id": "EDU020",
+    "category": "out_of_domain",
+    "difficulty": "unknown",
+    "query": "Book me a flight to London.",
+    "expected_concepts": ["scope limitation", "polite redirection"]
+  }
+]
